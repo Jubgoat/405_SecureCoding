@@ -18,6 +18,7 @@
     <None Include="..\..\..\OneDrive\Desktop\SchoolProjects_and_SourceFolders\405 -  security FORFINAL\CS 405 M2 SQLInjection code files\CppProperties.json">
       <Filter>Source Files</Filter>
     </None>
+    <None Include="README.md" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="..\..\..\OneDrive\Desktop\SchoolProjects_and_SourceFolders\405 -  security FORFINAL\CS 405 M2 SQLInjection code files\SQLInjection.cpp">

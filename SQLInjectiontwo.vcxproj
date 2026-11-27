@@ -124,6 +124,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <None Include="..\..\..\OneDrive\Desktop\SchoolProjects_and_SourceFolders\405 -  security FORFINAL\CS 405 M2 SQLInjection code files\CppProperties.json" />
+    <None Include="README.md" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="..\..\..\OneDrive\Desktop\SchoolProjects_and_SourceFolders\405 -  security FORFINAL\CS 405 M2 SQLInjection code files\SQLInjection.cpp" />
