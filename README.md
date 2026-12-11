@@ -13,3 +13,14 @@ The project needs SQLite3 and libsodium. SQLite is included as `sqlite3.c` and `
 ## Running it
 
 When the program runs, it builds the USERS table, runs normal queries, attempts five injected queries that the filter should reject, and then tries the same hostile input against the parameterized query, which returns nothing. It finishes with login checks and a set of self tests. Every self test prints PASS or FAIL, and the program returns a non-zero exit code if any of them fail.
+
+## Dependencies
+
+- **SQLite**: vendored (`sqlite3.c`, `sqlite3.h` in the repo root). No setup.
+- **libsodium**: required. Install with vcpkg:
+      vcpkg install libsodium:x64-windows
+      vcpkg integrate install
+  Then open `SQLInjectiontwo.sln` in Visual Studio 2022 and build x64/Debug.
+
+Build verified with Visual Studio 2022 (v143), x64/Debug.
+Run the exe and confirm `All self tests passed.` and exit code 0.

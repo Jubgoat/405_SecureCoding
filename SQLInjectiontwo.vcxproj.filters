@@ -15,22 +15,24 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <None Include="..\..\..\OneDrive\Desktop\SchoolProjects_and_SourceFolders\405 -  security FORFINAL\CS 405 M2 SQLInjection code files\CppProperties.json">
+    <None Include="CppProperties.json">
       <Filter>Source Files</Filter>
     </None>
     <None Include="README.md" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\OneDrive\Desktop\SchoolProjects_and_SourceFolders\405 -  security FORFINAL\CS 405 M2 SQLInjection code files\SQLInjection.cpp">
+    <ClCompile Include="SQLInjection.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\OneDrive\Desktop\SchoolProjects_and_SourceFolders\405 -  security FORFINAL\CS 405 M2 SQLInjection code files\sqlite3.c">
+    <ClCompile Include="sqlite3.c">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\..\..\OneDrive\Desktop\SchoolProjects_and_SourceFolders\405 -  security FORFINAL\CS 405 M2 SQLInjection code files\sqlite3.h">
+    <ClInclude Include="sqlite3.h">
       <Filter>Source Files</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
+
+

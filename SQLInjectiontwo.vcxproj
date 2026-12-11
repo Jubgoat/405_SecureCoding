@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|Win32">
@@ -123,17 +123,19 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <None Include="..\..\..\OneDrive\Desktop\SchoolProjects_and_SourceFolders\405 -  security FORFINAL\CS 405 M2 SQLInjection code files\CppProperties.json" />
+    <None Include="CppProperties.json" />
     <None Include="README.md" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\OneDrive\Desktop\SchoolProjects_and_SourceFolders\405 -  security FORFINAL\CS 405 M2 SQLInjection code files\SQLInjection.cpp" />
-    <ClCompile Include="..\..\..\OneDrive\Desktop\SchoolProjects_and_SourceFolders\405 -  security FORFINAL\CS 405 M2 SQLInjection code files\sqlite3.c" />
+    <ClCompile Include="SQLInjection.cpp" />
+    <ClCompile Include="sqlite3.c" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\..\..\OneDrive\Desktop\SchoolProjects_and_SourceFolders\405 -  security FORFINAL\CS 405 M2 SQLInjection code files\sqlite3.h" />
+    <ClInclude Include="sqlite3.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
 </Project>
+
+
